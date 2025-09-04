@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Lenis smooth scroll styles */
+@layer utilities {
+  .lenis .lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis .lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis .lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis .lenis-smooth iframe {
+    pointer-events: none;
+  }
+}
+
+/* Custom font loading */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400&display=swap");
+
+body {
+  font-family: "Libre Baskerville", "Apple Garamond Light", serif;
+}
